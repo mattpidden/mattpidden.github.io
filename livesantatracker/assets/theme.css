@@ -1,0 +1,31 @@
+/* Live Santa Tracker's colours */
+:root {
+	--primary-color: #0e1a42;
+	--secondary-color: #4f5872;
+	--link-color: #c20c0c;
+	--link-dark-color: #970909;
+	--background-color: #f8f9fc;
+	--surface-color: #ffffff;
+	--hover-tint: rgba(194, 12, 12, 0.07);
+	--accent-gradient: linear-gradient(to right, #970909, #c20c0c, #e03a3a);
+}
+
+body { background-image: url("pattern.svg"); }
+
+/* slideshow of tall phone screenshots in the hero */
+/* the screenshots have a white background; multiply lets the page show through it */
+.phone-stage { width: 100%; overflow: hidden; mix-blend-mode: multiply; }
+.phone-track { display: flex; width: 400%; animation: slide 28s infinite ease-in-out; }
+.phone-track img { display: block; width: 25%; height: auto; flex: none; }
+
+@keyframes slide {
+	0%, 21.4%  { transform: translateX(0); }
+	25%, 46.4% { transform: translateX(-25%); }
+	50%, 71.4% { transform: translateX(-50%); }
+	75%, 100%  { transform: translateX(-75%); }
+}
+
+.hero-image { width: min(clamp(220px, 24vw, 370px), 36vh); }
+.stars { color: #a87412; letter-spacing: 1px; }
+
+@media (max-width: 1024px) { .hero-image { width: 260px; } }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+	<!-- Faint Christmas doodles, tiled behind the page -->
+	<g fill="none" stroke="#0e1a42" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.06">
+		<!-- snowflakes -->
+		<g id="f" transform="translate(110 110)"><path d="M0-32v64M-28-16l56 32M-28 16l56-32M-7-28l7 7 7-7M-7 28l7-7 7 7M-28-8l9-1-3-9M28 8l-9 1 3 9M-28 8l9 1-3 9M28-8l-9-1 3-9"/></g>
+		<use href="#f" transform="translate(240 460) scale(.8)"/><use href="#f" transform="translate(470 250) scale(.7)"/>
+		<!-- tree -->
+		<path d="M340 60l-28 40h14l-24 36h16l-24 36h92l-24-36h16l-24-36h14zM332 172v18h16v-18"/>
+		<!-- present -->
+		<path d="M560 90h80v60h-80zM552 74h96v16h-96zM592 74v76M608 74v76M600 74c-10-24-34-20-28 0M600 74c10-24 34-20 28 0"/>
+		<!-- bauble -->
+		<circle cx="110" cy="350" r="30"/><path d="M104 320v-8h12v8M110 312v-30M81 342c20 12 38-10 58 0M81 358c20 12 38-10 58 0"/>
+		<!-- route with pins -->
+		<path d="M250 380c40-60 110-60 150-10" stroke-dasharray="6 8"/><path d="M250 380c-16-20-12-34 0-34s16 14 0 34zM400 370c-16-20-12-34 0-34s16 14 0 34z"/>
+		<!-- stocking -->
+		<path d="M90 540h50v16H90zM96 556v44c-20 8-34 18-30 30 6 14 34 8 68-20v-54"/>
+		<!-- star -->
+		<path d="M600 570l10 22 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z"/>
+	</g>
+</svg>

@@ -1,0 +1,13 @@
+/* Foil Run's colours, from the game's own menus */
+:root {
+	--primary-color: #16243a;
+	--secondary-color: #46566d;
+	--link-color: #c2370f;
+	--link-dark-color: #96290a;
+	--background-color: #fffaf0;
+	--surface-color: #ffffff;
+	--hover-tint: rgba(255, 90, 54, 0.1);
+	--accent-gradient: linear-gradient(to right, #c2370f, #ff5a36);
+}
+
+body { background-image: url("pattern.svg"); }
