@@ -1,0 +1,43 @@
+/* The Picks' colours: crimson and navy, from the app and its icon */
+:root {
+	--primary-color: #1c2b46;
+	--secondary-color: #4d586d;
+	--link-color: #c81e3e;
+	--link-dark-color: #9c1430;
+	--background-color: #f5f3f2;
+	--surface-color: #ffffff;
+	--hover-tint: rgba(200, 30, 62, 0.07);
+	--accent-gradient: linear-gradient(to right, #9c1430, #d81f45, #ee2450);
+}
+
+body { background-image: url("pattern.svg"); }
+
+/* slideshow of phones in the hero; the last one repeats the first so it loops.
+   the screenshots stop short of the bottom of the phone, so the phones fade out there */
+.phone-stage { width: 100%; overflow: hidden; }
+.phone-track { display: flex; width: 500%; animation: slide 28s infinite ease-in-out; }
+
+.phone {
+	box-sizing: border-box;
+	flex: none;
+	width: calc(20% - 12px);
+	margin: 0 6px;
+	padding: 0.7% 0.7% 0;
+	border-radius: 18% 18% 0 0 / 9.4% 9.4% 0 0;
+	background: #0b0b0d;
+	box-shadow: inset 0 0 0 2px #b9b7b4, inset 0 0 0 3px #55534f;
+	-webkit-mask-image: linear-gradient(#000 78%, transparent 99%);
+	mask-image: linear-gradient(#000 78%, transparent 99%);
+}
+.phone img { display: block; width: 100%; height: auto; border-radius: 15% 15% 0 0 / 8% 8% 0 0; }
+
+@keyframes slide {
+	0%, 21.4%  { transform: translateX(0); }
+	25%, 46.4% { transform: translateX(-20%); }
+	50%, 71.4% { transform: translateX(-40%); }
+	75%, 96.4% { transform: translateX(-60%); }
+	100%       { transform: translateX(-80%); }
+}
+
+.hero-image:has(.phone-stage) { width: min(clamp(220px, 24vw, 370px), 36vh); }
+@media (max-width: 1024px) { .hero-image:has(.phone-stage) { width: 260px; } }

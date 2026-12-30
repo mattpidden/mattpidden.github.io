@@ -1,13 +1,13 @@
-/* Foil Run's colours, from the game's own menus */
+/* Foil Run's colours: ocean blue and navy, from the app icon */
 :root {
 	--primary-color: #16243a;
 	--secondary-color: #46566d;
-	--link-color: #c2370f;
-	--link-dark-color: #96290a;
+	--link-color: #0a6ca8;
+	--link-dark-color: #084f7c;
 	--background-color: #fffaf0;
 	--surface-color: #ffffff;
-	--hover-tint: rgba(255, 90, 54, 0.1);
-	--accent-gradient: linear-gradient(to right, #c2370f, #ff5a36);
+	--hover-tint: rgba(10, 108, 168, 0.08);
+	--accent-gradient: linear-gradient(to right, #084f7c, #0a78ba, #0c8fc4);
 }
 
 body { background-image: url("pattern.svg"); }

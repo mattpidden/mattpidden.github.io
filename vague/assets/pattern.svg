@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+	<!-- Faint weather doodles, tiled behind the page -->
+	<g fill="none" stroke="#17171f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.06">
+		<!-- clouds -->
+		<g id="c" transform="translate(110 110)"><path d="M-34 20a18 18 0 0 1 2-36 26 26 0 0 1 48-6 21 21 0 0 1 20 42z"/></g>
+		<use href="#c" transform="translate(260 460) scale(.9)"/>
+		<!-- rain -->
+		<path d="M92 146l-6 14M112 146l-6 14M132 146l-6 14"/>
+		<!-- sun -->
+		<circle cx="350" cy="110" r="24"/><path d="M350 74V62M350 146v12M314 110h-12M386 110h12M325 85l-8-8M375 135l8 8M375 85l8-8M325 135l-8 8"/>
+		<!-- umbrella -->
+		<path d="M550 130a50 50 0 0 1 100 0c-8-9-18-9-25 0-7-9-18-9-25 0-7-9-18-9-25 0-7-9-17-9-25 0zM600 80v-8M600 130v42c0 14 18 14 18 0"/>
+		<!-- snowflake -->
+		<path d="M110 310v64M82 326l56 32M82 358l56-32M103 314l7 7 7-7M103 370l7-7 7 7"/>
+		<!-- wind -->
+		<path d="M290 330h70c18 0 18-24 2-24-8 0-12 6-10 12M290 344h100c20 0 20 26 2 26-8 0-12-6-10-12M300 358h44"/>
+		<!-- thermometer -->
+		<path d="M590 300a10 10 0 0 1 20 0v52a18 18 0 1 1-20 0zM600 312v50M618 306h8M618 320h8M618 334h8"/><circle cx="600" cy="367" r="7"/>
+		<!-- lightning -->
+		<path d="M608 540l-26 42h20l-8 36 30-46h-20z"/>
+		<!-- a very vague temperature -->
+		<path d="M80 560l22 56 22-56"/><circle cx="140" cy="566" r="8"/>
+	</g>
+</svg>

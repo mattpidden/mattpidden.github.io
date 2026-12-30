@@ -1,0 +1,29 @@
+/* Vague's colours: the purple to blue it uses for a cold day */
+:root {
+	--primary-color: #17171f;
+	--secondary-color: #54545f;
+	--link-color: #4527b0;
+	--link-dark-color: #321a87;
+	--background-color: #f6f6f9;
+	--surface-color: #ffffff;
+	--hover-tint: rgba(69, 39, 176, 0.07);
+	--accent-gradient: linear-gradient(to right, #5a1280, #3a22b4, #2440e0);
+}
+
+body { background-image: url("pattern.svg"); }
+
+/* slideshow of phones in the hero; the last one repeats the first so it loops */
+.phone-stage { width: 100%; overflow: hidden; }
+.phone-track { display: flex; width: 500%; animation: slide 28s infinite ease-in-out; }
+.phone-track img { display: block; width: 20%; height: auto; flex: none; }
+
+@keyframes slide {
+	0%, 21.4%  { transform: translateX(0); }
+	25%, 46.4% { transform: translateX(-20%); }
+	50%, 71.4% { transform: translateX(-40%); }
+	75%, 96.4% { transform: translateX(-60%); }
+	100%       { transform: translateX(-80%); }
+}
+
+.hero-image:has(.phone-stage) { width: min(clamp(220px, 24vw, 370px), 36vh); }
+@media (max-width: 1024px) { .hero-image:has(.phone-stage) { width: 260px; } }

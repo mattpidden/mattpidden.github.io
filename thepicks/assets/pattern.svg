@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720">
+	<!-- Faint football doodles, tiled behind the page -->
+	<g fill="none" stroke="#1c2b46" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.06">
+		<!-- footballs -->
+		<g id="b" transform="translate(110 110)"><circle r="36"/><path d="M0-14l13 10-5 15H-8l-5-15zM0-14v-22M13-4l21-8M8 11l13 18M-8 11l-13 18M-13-4l-21-8"/></g>
+		<use href="#b" transform="translate(440 480) scale(.8)"/>
+		<!-- goal -->
+		<path d="M290 150V80h120v70M290 80l14 14h92l14-14M304 94v46M396 94v46M327 94v46M350 94v46M373 94v46M304 110h92M304 126h92"/>
+		<!-- trophy -->
+		<path d="M580 80h50v30a25 25 0 0 1-50 0zM580 88h-16c0 20 6 28 18 30M630 88h16c0 20-6 28-18 30M605 135v20M588 165h34v-10h-34z"/>
+		<!-- shirt -->
+		<path d="M80 330l28-14c8 12 24 12 32 0l28 14 14 28-20 10-8-12v66H94v-66l-8 12-20-10z"/>
+		<!-- home, draw, away -->
+		<rect x="290" y="300" width="120" height="40" rx="12"/><path d="M330 300v40M370 300v40M304 312v16M316 312v16M304 320h12M345 312v16h5a8 8 0 0 0 0-16zM383 328l7-16 7 16M386 322h8"/>
+		<!-- whistle -->
+		<path d="M560 340h70v16h-28a24 24 0 1 1-42-16zM580 326v-12M594 326l6-10M566 326l-6-10"/><circle cx="582" cy="362" r="8"/>
+		<!-- flag -->
+		<path d="M90 640V550l46 16-46 18"/>
+		<!-- pitch -->
+		<path d="M300 540h130v84H300zM365 540v84M300 562h20v40h-20M430 562h-20v40h20"/><circle cx="365" cy="582" r="16"/>
+	</g>
+</svg>
